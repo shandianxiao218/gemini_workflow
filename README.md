@@ -2,8 +2,9 @@
 
 与 Gemini 网页会话（Neon 模式）交互的**可复用技能与配套门禁脚本**。
 
-本工程把原先内嵌在个人 ZCode 配置中的 `gemini-web-session` 技能提取为独立工程，
-使其拥有独立的 Git 历史、可审查的变更记录与跨项目复用能力。
+本工程把原先内嵌在个人 ZCode 配置中的 Gemini 网页会话技能提取为独立工程，
+技能名为 `gemini_workflow`（见 SKILL.md frontmatter），使其拥有独立的 Git 历史、
+可审查的变更记录与跨项目复用能力。
 
 ## 组成
 

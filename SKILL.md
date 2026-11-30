@@ -1,5 +1,5 @@
 ---
-name: gemini-web-session
+name: gemini_workflow
 description: 用 ego lite（agent 专用浏览器，ego-browser）复用已登录的 Gemini 网页会话提问，并完整、可靠地取回 Markdown 回答；进入时一律确保模式为 Neon + 默认思考等级“中 深度适中”，并遵守“Neon=大脑、本地=执行者”的分工与闭环；每次真实任务同步静默抓取拒答证据，不另建排查任务。只要用户说“问一下 Gemini / 问一下 Neon / 问 Gemini / 问 Neon / 问问 Gemini / 问问 Neon / 请教 Gemini / 请教 Neon / 和 Gemini 讨论一下 / 和 Neon 讨论一下 / 跟 Gemini、Neon 聊聊”之类的话，就启动本 skill，即使用户没提“skill”、没说“网页版”也一样；希望跨任务复用这个 Gemini 登录态时同样使用本 skill。
 ---
 
