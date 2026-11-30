@@ -11,11 +11,26 @@
 | 文件 | 作用 |
 |---|---|
 | `SKILL.md` | 核心技能文档：分工与闭环、ego-browser 驱动、会话隔离/复用、模式验证、发问边界、截断探测、多代理门禁、技能维护 S1~S5 闭环 |
+| `skills/ego-browser/` | **内嵌的 ego-browser 官方 skill（v2.2.1）**：SKILL.md、安装指引、平台安装脚本、站点 learnings — 用户无需单独下载该插件包 |
+| `tools/bootstrap.py` | 一键部署：把主技能 + ego-browser 子技能安装到 Agent skills 目录 |
 | `tools/guard_gate.py` | 发问门禁（pack 三档阈值 / detect 四级截断判定 / resume / assemble / slice 证据切片） |
 | `tools/guard_session.py` | 会话决策器（NEW/WAIT/REUSE + 节流阀 + 半成品防护 + 健康度） |
 | `tools/guard_state.py` | 状态持久化（SQLite 运行态索引 + 3 份权威 JSONL） |
 | `tools/skill_landing.py` | 技能更新 S5 原子落盘（哈希核对 + 失败回滚） |
 | `tools/*_log.txt` | 验收留档（发问门禁与状态库两组基线） |
+
+### 安装（一键）
+
+```bash
+# 部署技能到 ZCode 全局 skills 目录（含内嵌 ego-browser 子技能）
+python tools/bootstrap.py --target ~/.agents/skills
+
+# 若 ego-browser 命令不可用，按内嵌指引安装 ego lite 浏览器本体一次：
+#   skills/ego-browser/references/install-windows.md
+#   skills/ego-browser/references/install-macos.md
+```
+
+ego lite 浏览器本体约 500MB 二进制，**不入库**；工程只整合其 skill 指南与安装脚本。
 
 ## 使用
 

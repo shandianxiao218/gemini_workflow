@@ -38,6 +38,8 @@ description: 用 ego lite（agent 专用浏览器，ego-browser）复用已登�
 
 浏览器任务前先按 `ego-browser` skill 的要求运行一次 `ego-browser skill`，读取与你安装的 ego lite 版本匹配的指南；本 skill 按 v2.2.1 编写，若版本号不同或输出含 `[ego-browser:notice]`，以新指南为准并同步修改本 skill。
 
+**本工程已内嵌 ego-browser skill（v2.2.1）**：位于 `skills/ego-browser/`（含 SKILL.md、安装指引、平台安装脚本与站点 learnings）。用 `python tools/bootstrap.py --target <skills根目录>` 可一键部署主技能与 ego-browser 子技能，无需单独下载插件包。ego lite 浏览器本体（约 500MB 二进制）仍需按 `skills/ego-browser/references/install-windows.md` / `install-macos.md` 安装一次；本工程只整合驱动指南与安装脚本，不打包二进制。
+
 ZCode 的 Bash 进程可能继承不到 onboarding 写入的 PATH，因此用稳定入口（版本升级也有效）：
 
 ```bash
