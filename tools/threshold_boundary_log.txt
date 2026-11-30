@@ -1,0 +1,15 @@
+[PASS] b1_text2199    exit=0 expect=0
+    [pack] verdict=PASS  total_chars=2199  body_chars=2199  reasons=输入类型=text(raw2199/QLEN2199)
+[PASS] b2_text2201    exit=1 expect=1
+    [pack] verdict=WARN  total_chars=2201  body_chars=2201  reasons=输入类型=text(raw2201/QLEN2201); QLEN 2201(raw 2201) 落在 text 软警区(2200); 软警护栏: 写软警标签+强制分段收口协议+异常一次即熔断回退2200
+[PASS] b3_text3499    exit=1 expect=1
+    [pack] verdict=WARN  total_chars=3499  body_chars=3499  reasons=输入类型=text(raw3499/QLEN3499); QLEN 3499(raw 3499) 落在 text 软警区(2200); 软警护栏: 写软警标签+强制分段收口协议+异常一次即熔断回退2200
+[PASS] b4_text3501    exit=2 expect=2
+    [pack] verdict=BLOCK  total_chars=3501  body_chars=3501  reasons=输入类型=text(raw3501/QLEN3501); QLEN 3501(raw 3501) > text 硬拦 3500
+[PASS] b5_dense1692   exit=2 expect=2
+    [pack] verdict=BLOCK  total_chars=1692  body_chars=1692  reasons=输入类型=dense(raw1692/QLEN1695); QLEN 1695(raw 1692) > dense 硬拦 1650; 超过 800 字但未检测到封版材料引用标记（软警）
+[PASS] b6_mixed2250   exit=2 expect=2
+    [pack] verdict=BLOCK  total_chars=2246  body_chars=2246  reasons=输入类型=mixed(raw2246/QLEN2246); QLEN 2246(raw 2246) > mixed 硬拦 2200; 超过 800 字但未检测到封版材料引用标记（软警）
+[PASS] b7_tail3524    exit=2 expect=2
+    [pack] verdict=BLOCK  total_chars=3524  body_chars=3300  reasons=输入类型=text(raw3524/QLEN3531); QLEN 3531(raw 3524) > text 硬拦 3500; 超过 800 字但未检测到封版材料引用标记（软警）
+[G1~G5] 44 cases 0 failed | [G6~G9] 39 cases 0 failed

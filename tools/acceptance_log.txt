@@ -1,0 +1,44 @@
+[PASS] G1       no-change check                            got=0 expect=0 
+[PASS] G1       tampered sealed check                      got=1 expect=1 
+[PASS] G1       tampered names file                        got=True expect=True 
+[PASS] G1       after restore check                        got=0 expect=0 
+[PASS] G1       diff soft no-block                         got=0 expect=0 
+[PASS] G1       missing-fields check-strict FAIL           got=1 expect=1 [seal][ASSERT FAIL] param: <not found> (缺字段按 FAIL 处理)
+[PASS] G2       pack g2_text2199                           got=0 expect=0 [pack] verdict=PASS  total_chars=2199  body_chars=2199  reasons=输入类型=text(raw2199/QLEN2199)
+[PASS] G2       pack g2_text2201                           got=1 expect=1 [pack] verdict=WARN  total_chars=2201  body_chars=2201  reasons=输入类型=text(raw2201/QLEN2201); QLEN 2201(raw 2201) 落在 text 软警区(2200); 软警护栏: 写软警标签+强制分段收口协议+异常一次即熔断回退2200
+[PASS] G2       pack g2_text3499                           got=1 expect=1 [pack] verdict=WARN  total_chars=3499  body_chars=3499  reasons=输入类型=text(raw3499/QLEN3499); QLEN 3499(raw 3499) 落在 text 软警区(2200); 软警护栏: 写软警标签+强制分段收口协议+异常一次即熔断回退2200
+[PASS] G2       pack g2_text3501                           got=2 expect=2 [pack] verdict=BLOCK  total_chars=3501  body_chars=3501  reasons=输入类型=text(raw3501/QLEN3501); QLEN 3501(raw 3501) > text 硬拦 3500
+[PASS] G2       pack dense degrade                         got=2 expect=2 [pack] verdict=BLOCK  total_chars=1692  body_chars=1692  reasons=输入类型=dense(raw1692/QLEN1695); QLEN 1695(raw 1692) > dense 硬拦 1650; 超过 800 字但未检测到封版材料引用标记（软警）
+[PASS] G2       pack mixed hard                            got=2 expect=2 [pack] verdict=BLOCK  total_chars=2246  body_chars=2246  reasons=输入类型=mixed(raw2246/QLEN2246); QLEN 2246(raw 2246) > mixed 硬拦 2200; 超过 800 字但未检测到封版材料引用标记（软警）
+[PASS] G2       pack tail counted                          got=2 expect=2 [pack] verdict=BLOCK  total_chars=3524  body_chars=3300  reasons=输入类型=text(raw3524/QLEN3531); QLEN 3531(raw 3524) > text 硬拦 3500; 超过 800 字但未检测到封版材料引用标记（软警）
+[PASS] G2       plain mention resume no-trigger            got=0 expect=0 
+[PASS] G2       explicit --resume triggers                 got=2 expect=2 
+[PASS] G2       pack bare-short                            got=2 expect=2 
+[PASS] G2       detect ans_complete.txt                    got=COMPLETE expect=COMPLETE 
+[PASS] G2       detect ans_part.txt                        got=PART_COMPLETE expect=PART_COMPLETE 
+[PASS] G2       detect ans_marker.txt                      got=TRUNCATED_IN_MARKER expect=TRUNCATED_IN_MARKER 
+[PASS] G2       detect ans_bracket.txt                     got=COMPLETE expect=COMPLETE 
+[PASS] G2       detect ans_nostart.txt                     got=REFUSAL expect=REFUSAL 
+[PASS] G2       detect fence-ignored                       got=TRUNCATED_IN_BODY expect=TRUNCATED_IN_BODY 
+[PASS] G2       assemble 3-round ok                        got=0 expect=0 overlap_warnings=True
+[PASS] G2       assemble wrong anchor                      got=1 expect=1 
+[PASS] G2       assemble skipped PART                      got=1 expect=1 
+[PASS] G3       all production scripts                     got=0 expect=0 55 files
+[PASS] G3       bad function name                          got=1 expect=1 
+[PASS] G3       toolbox + string()                         got=1 expect=1 
+[PASS] G3       comments no false-positive                 got=0 expect=0 
+[PASS] G4       block bad.dat                              got=1 expect=1 
+[PASS] G4       block data_dir/x.bin                  got=1 expect=1 
+[PASS] G4       block data/e_ph                            got=1 expect=1 
+[PASS] G4       block 6MB file                             got=1 expect=1 
+[PASS] G4       deleted .m no crash                        got=0 expect=0 
+[PASS] G4       msg no-id                                  got=1 expect=1 
+[PASS] G4       msg no-metric                              got=1 expect=1 
+[PASS] G4       msg valid                                  got=0 expect=0 
+[PASS] G4       msg docs                                   got=0 expect=0 
+[PASS] G4       msg wip                                    got=0 expect=0 
+[PASS] G4       msg tools                                  got=0 expect=0 
+[PASS] G4       msg merge                                  got=0 expect=0 
+[PASS] G4       msg seal                                   got=0 expect=0 
+[PASS] G4       push default block                         got=1 expect=1 
+[PASS] G4       push with token                            got=0 expect=0 

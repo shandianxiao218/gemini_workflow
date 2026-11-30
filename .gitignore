@@ -1,0 +1,14 @@
+# Python 缓存
+__pycache__/
+*.pyc
+
+# 本地运行态（非权威数据）
+tools/session_state.json
+*.db
+*.db-wal
+*.db-shm
+
+# 编辑器/系统
+~$*
+*.swp
+.DS_Store

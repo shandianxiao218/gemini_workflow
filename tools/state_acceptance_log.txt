@@ -1,0 +1,39 @@
+[PASS] G6     outline                                      got=0 expect=0 
+[PASS] G6     outline has func line                        got=True expect=True 
+[PASS] G6     precise slice                                got=0 expect=0 
+[PASS] G6     evidence header                              got=True expect=True 
+[PASS] G6     line numbering                               got=True expect=True 
+[PASS] G6     evidence end                                 got=True expect=True 
+[PASS] G6     auto chunking >800                           got=True expect=True chunks=5
+[PASS] G6     grep filter                                  got=0 expect=0 
+[PASS] G6     tail filter                                  got=0 expect=0 
+[PASS] G6     long line warns                              got=True expect=True 
+[PASS] G6     evidence packable                            got=True expect=True 
+[PASS] G7     init                                         got=0 expect=0 
+[PASS] G7     user_version=1                               got=True expect=True 
+[PASS] G7     add decision                                 got=0 expect=0 
+[PASS] G7     add failure                                  got=0 expect=0 
+[PASS] G7     add issue                                    got=0 expect=0 
+[PASS] G7     brief <=500                                  got=0 expect=0 
+[PASS] G7     brief has decision                           got=True expect=True 
+[PASS] G7     fts search RID                               got=True expect=True 
+[PASS] G7     LIKE fallback CN                             got=True expect=True 
+[PASS] G7     supersede inserts new                        got=True expect=True 
+[PASS] G7     brief after supersede                        got=True expect=True 
+[PASS] G7     delete trigger blocks                        got=True expect=True 
+[PASS] G7     trigger blocks tamper update                 got=True expect=True 
+[PASS] G7     verify integrity+chain                       got=0 expect=0 
+[PASS] G7     verify detects tampered hash                 got=True expect=True 
+[PASS] G7     backup VACUUM INTO                           got=0 expect=0 
+[PASS] G7     export JSONL                                 got=0 expect=0 
+[PASS] G8     rebuild from JSONL                           got=0 expect=0 
+[PASS] G8     local tables preserved                       got=True expect=True 1->1
+[PASS] G7     brief after rebuild                          got=True expect=True 
+[PASS] G7     verify after rebuild                         got=0 expect=0 
+[PASS] G8     cold rebuild no DB                           got=0 expect=0 
+[PASS] G8     cold rebuild brief                           got=True expect=True 
+[PASS] G8     cold rebuild verify                          got=0 expect=0 
+[PASS] G7     archive cold rows                            got=0 expect=0 
+[PASS] G9     .db staged blocked                           got=1 expect=1 
+[PASS] G9     jsonl allowed                                got=0 expect=0 
+[PASS] G9     G1~G5 regression 44                          got=0 expect=0 ACCEPTANCE G1~G4: 44 cases, 0 failed
